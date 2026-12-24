@@ -1,17 +1,17 @@
 {
     "currently_under_test": false,
     "days_until_next_test": 2,
-    "end_datetime": "2026-12-23T11:00:40.182868",
-    "end_epoch": 1798023640.182868,
+    "end_datetime": "2026-12-24T07:25:27.421643",
+    "end_epoch": 1798097127.421643,
     "name": "Mitchell_Krog_Snooping_IPS",
-    "previous_end_datetime": "2026-12-22T12:56:34.864635",
-    "previous_end_epoch": 1797944194.864635,
-    "previous_start_datetime": "2026-12-22T12:56:33.702466",
-    "previous_start_epoch": 1797944193.702466,
+    "previous_end_datetime": "2026-12-23T11:00:40.182868",
+    "previous_end_epoch": 1798023640.182868,
+    "previous_start_datetime": "2026-12-23T10:59:37.757126",
+    "previous_start_epoch": 1798023577.757126,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "",
-    "start_datetime": "2026-12-23T10:59:37.757126",
-    "start_epoch": 1798023577.757126
+    "start_datetime": "2026-12-24T07:25:26.233783",
+    "start_epoch": 1798097126.233783
 }
